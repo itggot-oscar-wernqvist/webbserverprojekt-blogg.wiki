@@ -26,4 +26,4 @@ Problem jag upplevde var hur jag skulle få tiden att se ut på rätt sätt så 
 
 ### Nästa gång
 
-Nästa gång ska jag fixa så att man kan ta bort posts 
+Nästa gång ska jag fixa så att man kan ta bort posts, och felhantering för om man skapar två användare med samma namn

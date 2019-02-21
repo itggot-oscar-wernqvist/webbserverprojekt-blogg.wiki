@@ -12,7 +12,7 @@ Ett problem var att få in mitt ER-diagram här
 Nästa gång ska jag börja med funktionaliteten
 
 
-## 7/2 2019
+## 21/2 2019
 ### Vad har du gjort
 
 Jag har fixat ett inloggningssystem och ett sätt att skapa posts på. Jag har lagt till så att det står vilket person som skrivit och vilken tid det är gjort på. 

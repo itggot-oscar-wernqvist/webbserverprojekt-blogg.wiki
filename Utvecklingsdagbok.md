@@ -18,7 +18,7 @@ Nästa gång ska jag börja med funktionaliteten
 Jag har fixat ett inloggningssystem och ett sätt att skapa posts på. Jag har lagt till så att det står vilket person som skrivit och vilken tid det är gjort på. 
 
 Huvudsidan just nu:
-![](https://imgur.com/a/f35kwYz)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/f35kwYz"><a href="//imgur.com/f35kwYz"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 ### Problem
 

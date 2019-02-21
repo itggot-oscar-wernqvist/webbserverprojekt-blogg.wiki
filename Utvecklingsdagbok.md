@@ -10,3 +10,20 @@ Ett problem var att få in mitt ER-diagram här
 ### Nästa Gång
 
 Nästa gång ska jag börja med funktionaliteten
+
+
+## 7/2 2019
+### Vad har du gjort
+
+Jag har fixat ett inloggningssystem och ett sätt att skapa posts på. Jag har lagt till så att det står vilket person som skrivit och vilken tid det är gjort på. 
+
+Huvudsidan just nu:
+![](https://drive.google.com/file/d/1enNPXlu3UWfhXKeq7CsWv70tP8W2RWM9/view?usp=sharing)
+
+### Problem
+
+Problem jag upplevde var hur jag skulle få tiden att se ut på rätt sätt så jag fick söka igenom alla olika alternativ på rubydoc.
+
+### Nästa gång
+
+Nästa gång ska jag fixa så att man kan ta bort posts 

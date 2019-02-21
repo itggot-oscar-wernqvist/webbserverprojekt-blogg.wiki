@@ -18,7 +18,7 @@ Nästa gång ska jag börja med funktionaliteten
 Jag har fixat ett inloggningssystem och ett sätt att skapa posts på. Jag har lagt till så att det står vilket person som skrivit och vilken tid det är gjort på. 
 
 Huvudsidan just nu:
-![](https://drive.google.com/file/d/1enNPXlu3UWfhXKeq7CsWv70tP8W2RWM9/view?usp=sharing)
+![](https://imgur.com/a/f35kwYz)
 
 ### Problem
 

@@ -12,6 +12,10 @@ Ett problem var att få in mitt ER-diagram här
 Nästa gång ska jag börja med funktionaliteten
 
 
+Edit 14/3:
+
+![](https://imgur.com/uOgtJri)
+
 ## 21/2 2019
 ### Vad har du gjort
 

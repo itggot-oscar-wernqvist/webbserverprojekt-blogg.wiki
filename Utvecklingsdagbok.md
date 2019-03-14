@@ -14,7 +14,7 @@ Nästa gång ska jag börja med funktionaliteten
 
 Edit 14/3:
 
-![](https://imgur.com/uOgtJri)
+![](https://i.imgur.com/uOgtJri.png)
 
 ## 21/2 2019
 ### Vad har du gjort
